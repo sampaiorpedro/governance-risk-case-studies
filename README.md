@@ -16,7 +16,27 @@ A critical evaluation of the governance and control failures behind one of Austr
 
 ### Quantifying the risk with FAIR
 
-I applied the Factor Analysis of Information Risk (FAIR) model to show how Optus could have framed this exposure as a financial figure before the breach happened, rather than a technical footnote. FAIR decomposes risk into loss event frequency and loss magnitude, both expressed as ranges rather than single point estimates. Applied to Optus, a realistic frequency estimate against a magnitude range running into the hundreds of millions, once penalties, litigation, and remediation are included, would have produced an annualised expected loss large enough to justify board level intervention well before the breach occurred.
+The Factor Analysis of Information Risk (FAIR) model splits risk into how often a loss happens and how much it costs. I used it to show how this exposure could have reached the board as a dollar figure instead of a technical footnote.
+
+**How much: reported costs of comparable Australian breaches**
+
+| Company | Breach | Reported cost | What the figure covers |
+|---|---|---|---|
+| Latitude | March 2023 | A$76m | Pre-tax costs and provisions, first half of 2023 [7] |
+| Medibank | October 2022 | A$125.9m | A$46.4m (FY23) + A$39.8m (FY24) + A$39.7m (FY25) [8][9] |
+| Optus | September 2022 | A$140m | Amount set aside in November 2022 [10] |
+
+**How often: a break-even test.** I did not have reliable data on how often a breach like this hits one company, so I did not guess a rate. The table shows the expected loss per year (cost x chance in a year) at different chances.
+
+| Chance of a breach in a year | At the lowest cost (A$76m) | At the highest cost (A$140m) |
+|---|---|---|
+| 1 in 10 | A$7.6m | A$14.0m |
+| 1 in 50 | A$1.5m | A$2.8m |
+| 1 in 100 | A$0.8m | A$1.4m |
+
+**What it shows.** Even at a 1 in 100 chance, the expected loss is about A$0.8m to A$1.4m a year. If securing the API costs less than that, the control pays for itself. That is a question a board can answer.
+
+**Limits.** These costs were only known after 2022, so a board could not have used them before the breach. Three large cases are not an average, and the totals are not measured the same way. They also leave out penalties still to be decided, including the regulator's case against Optus, filed in August 2025 [11].
 
 ### Governance improvement plan
 
@@ -119,6 +139,11 @@ This started as a university assignment. For this version the main figures were 
 4. OAIC, [Australian Clinical Labs ordered to pay penalties](https://www.oaic.gov.au/news/media-centre/australian-clinical-labs-ordered-to-pay-penalties-in-relation-to-medlab-pathology-data-breach-in-first-for-privacy-act), October 2025. Judgment: [2025] FCA 1224
 5. Attorney-General's Department, [Privacy Reform Consultation Paper](https://consultations.ag.gov.au/rights-and-protections/privacy-reform/user_uploads/consultation_paper.pdf), August 2026
 6. Gilbert + Tobin, [Tranche 2 of Privacy Act reform](https://www.gtlaw.com.au/insights/one-giant-leap-tranche-2-of-privacy-act-reform), 2026
+7. Latitude, [Half year results announcement](https://announcements.asx.com.au/asxpdf/20230818/pdf/05srswqwwd6vs2.pdf), August 2023
+8. iTnews, [Medibank's data breach costs anticipated to reach $126m by mid-2025](https://www.itnews.com.au/news/medibanks-data-breach-costs-anticipated-to-reach-126m-by-mid-2025-610905), August 2024
+9. Medibank, [FY25 results](https://announcements.asx.com.au/asxpdf/20250828/pdf/06ngcv5wyxy3kp.pdf), August 2025
+10. ARN, [Optus facing legal action by OAIC over 2022 data breach](https://www.arnnet.com.au/article/4036247/optus-facing-legal-action-by-aic-over-2022-data-breach.html), August 2025
+11. ABC News, [Optus sued by privacy regulator](https://www.abc.net.au/news/2025-08-08/optus-sued-by-privacy-regulator-alleged-failures-22-cyber-attack/105628586), August 2025
 
 ## Frameworks and standards referenced
 
